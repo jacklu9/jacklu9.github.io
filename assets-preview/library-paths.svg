@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="t d">
+<title id="t">Ways to encounter My Library</title><desc id="d">Three lines from the central book tower lead to a drawing for section and archive, one for spatial wire studies, and one for staged music.</desc>
+<rect width="780" height="430" fill="#e9edf1"/>
+<g fill="none" stroke="#607a93" stroke-width="1.6">
+<rect x="71" y="157" width="132" height="132"/>
+<path d="M84 276h105 M84 255h105 M84 234h105 M84 213h105 M84 192h105 M93 167v112 M116 167v112 M137 167v112 M159 167v112 M180 167v112" opacity=".55"/>
+<path d="M203 223h135m0 0-52-132h172m-120 132h120m-120 0-52 132h172" opacity=".8"/>
+<g stroke-width="2.6">
+<path d="M483 109h206m-186-12h165M520 84h145m-112-14h64m-105 39V95m64 14V71m58 38V84"/>
+<path d="M487 214c32-9 45-53 88-36 26 11 12 60-14 66-36 9-21-70 26-69 50 2 47 60 98 54"/>
+<path d="M485 343h185m-169-14h152m-137-13h120m-100-14h80m-103 66h137m-68-76v86"/>
+</g>
+</g>
+<g fill="#33495d" font-family="system-ui,sans-serif" font-size="21">
+<text x="72" y="318">Book tower</text><text x="481" y="145">Section &amp; archive</text><text x="481" y="273">Drawing in space</text><text x="481" y="396">Paper theatre</text>
+</g>
+</svg>
