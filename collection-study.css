@@ -1,0 +1,56 @@
+/* Research plates in the existing site grid */
+body.reading{--ink:#1c302f;--red:#9b3a22;--fine:#ccd4d1;max-width:59rem;color:var(--ink)}
+.reading main{line-height:1.58}
+.reading main a{text-underline-offset:.18em;text-decoration-thickness:1px;color:#185167}
+.reading main a:hover{color:var(--red)}
+.reading .meta{margin:0 0 .75rem}
+.reading h1{font:normal clamp(2.35rem,5.4vw,3.95rem)/1.04 Georgia,serif;letter-spacing:-.038em}
+.reading main h2{font:normal clamp(1.62rem,3.4vw,2.25rem)/1.13 Georgia,serif;letter-spacing:-.024em;margin:0 0 .82rem}
+.reading .intro{font-size:clamp(1.06rem,2.05vw,1.24rem);line-height:1.5;max-width:64ch;margin:.9rem 0 1.1rem;color:#364d4c}
+.reading .toolbar{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem 1.3rem;font-size:.94rem;margin:0 0 1.5rem}
+.reading .toolbar a:first-child{font-weight:630}
+.reading .ed{display:inline-block;font-size:.79rem;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.reading figure{margin:0}
+.reading figure img{display:block;width:100%;height:auto}
+.reading figcaption{font-size:.88rem;color:#465551;margin-top:.58rem;line-height:1.45}
+.reading .hero,.reading .spread,.reading .plates{margin:1.6rem 0 2.5rem}
+.reading .essay-block{max-width:72ch;margin:2.7rem auto 1.8rem}
+.reading .essay-block p{font-size:1.03rem;line-height:1.68}
+.reading .spread{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.12rem}
+.reading .plate-switch{display:flex;flex-wrap:wrap;gap:0 1.25rem;border-top:1px solid var(--fine);margin:0 0 .75rem}
+.reading .plate-switch button{border:none;color:#43605f;background:transparent;cursor:pointer;padding:.75rem 0 .52rem;font:inherit;font-size:.93rem;border-top:3px solid transparent}
+.reading .plate-switch button[aria-pressed=true]{border-color:var(--red);color:var(--red);font-weight:620}
+.reading button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.reading .plates figure+figure{margin-top:1.5rem}
+.reading .plates[data-ready] figure{margin:0}
+.reading .plates figure img{aspect-ratio:16/9;object-fit:contain;background:#f3f2ed}
+.reading .chapters{border-top:1px solid var(--fine);margin-top:3rem;padding-top:1.7rem}
+.reading .chapters ol{list-style:none;margin:1.12rem 0 1rem;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.6rem}
+.reading .chapters ol a{display:flex;align-items:baseline;gap:.8rem;padding:.68rem 0;text-decoration:none;border-top:1px solid var(--fine);font-size:.96rem}
+.reading .chapters ol a:hover{text-decoration:underline}
+.reading .chapters span,.reading .folio{font-variant-numeric:tabular-nums;font-size:.8rem;color:var(--red);min-width:3.1rem}
+.reading .folio{font-weight:650;text-transform:uppercase;letter-spacing:.1em}
+.reading .chapters small{margin-left:auto;color:var(--muted);white-space:nowrap}
+.reading .col-works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 1.35rem}
+.reading .col-works article{min-width:0}
+.reading .col-works img{width:100%;display:block;height:auto;aspect-ratio:16/9;object-fit:cover}
+.reading .col-works h3{margin:.7rem 0 .28rem;font-size:1.06rem}
+.reading .col-works p{margin:0;font-size:.98rem}
+.reading .credits{margin:1.5rem 0 0;max-width:84ch}
+.reading [hidden]{display:none!important}
+@media(max-width:40rem){
+.reading .spread,.reading .col-works,.reading .chapters ol{grid-template-columns:1fr}
+.reading .ed{width:100%;margin:0}
+.reading .plate-switch{gap:0 .95rem}
+.reading .plate-switch button{font-size:.85rem}
+.reading .essay-block{margin:2rem 0 1.3rem}
+.reading .hero,.reading .spread,.reading .plates{margin:1.25rem 0 1.8rem}
+.reading .chapters ol a{font-size:.9rem;gap:.45rem}
+}
+@media print{
+.reading .plate-switch,.reading .report-reader{display:none}
+.reading .plates figure[hidden]{display:block!important}
+.reading figure,.reading .col-works article{break-inside:avoid}
+}
+.reading .plates[aria-label="Interiors of the Arts Centre"] img{aspect-ratio:1561/1126}
+.reading .plates[aria-label="The exhibition and architectural workshop"] img{aspect-ratio:8/5}
