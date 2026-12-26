@@ -1,7 +1,7 @@
 for (const group of document.querySelectorAll('.plates')) {
   const views = [...group.querySelectorAll('figure')];
   const tools = document.createElement('div');
-  tools.className = 'plate-switch';
+  tools.className = 'inline plate-switch';
   tools.setAttribute('role', 'group');
   tools.setAttribute('aria-label', group.getAttribute('aria-label'));
   function select(index) {
