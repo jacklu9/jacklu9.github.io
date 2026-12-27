@@ -1,0 +1,17 @@
+{
+  "clay": {
+    "title": "Podium clay paving",
+    "source": "My Library, procedural stretcher bond",
+    "tileMetres": 4.2,
+    "albedo": "clay.webp",
+    "normal": "clay-normal.jpg"
+  },
+  "concrete": {
+    "title": "Hacked Concrete",
+    "source": "https://polyhaven.com/a/hacked_concrete",
+    "licence": "CC0 1.0",
+    "tileMetres": 0.5,
+    "albedo": "concrete.webp",
+    "normal": "concrete-normal.jpg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "originX": -5,
+  "originZ": 39,
+  "width": 271,
+  "height": 191,
+  "cellSize": 0.1,
+  "floorY": 0,
+  "radius": 0.32,
+  "heightAboveFloor": 1.86,
+  "filename": "Lakeside.walk.bin",
+  "source": "Lakeside.glb.pack",
+  "encoding": "uint8, 1 walkable, 0 blocked",
+  "order": "row-major, X increasing fastest then Z increasing",
+  "origin": "centre of cell 0,0",
+  "count": 20528,
+  "areaM2": 205.28,
+  "minimumCentreClearance": 0.3907
+}
